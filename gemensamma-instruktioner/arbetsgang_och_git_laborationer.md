@@ -206,7 +206,7 @@ Skicka dina commits till ditt privata repository på GitHub:
 git push
 ```
 
-Pusha regelbundet under arbetets gång, inte enbart när laborationen är färdig. Då finns arbetet sparat på GitHub och utvecklingshistoriken blir tillgänglig inför redovisningen.
+Pusha regelbundet under arbetets gång, inte enbart när laborationen är färdig. Då finns arbetet sparat på GitHub och utvecklingshistoriken blir tillgänglig inför redovisningen. Observera att alla laborationer kräver minst 3 commits.
 
 Kom ihåg skillnaden:
 

@@ -114,7 +114,7 @@ E ska testa tillägg, sökning, borttagning och full spara-starta om-ladda-kontr
 
 # Inlämning och redovisningsversion
 
-Använd`kontakbok_inlamning_projektredovisning.pdf` för att lämna in följande information i Canvas senast dagen före redovisningen:
+Använd "*inlämningsblanket inför projketredovisning, Kontaktbok*", för att lämna in följande information i Canvas senast dagen före redovisningen:
 
 - valt projekt,
 - önskad betygsnivå,

@@ -1,14 +1,12 @@
-# Projektarbete - Bullcow
+# Projektarbete - Kontaktbok
 
 ## Innan du börjar arbeta
 
 Läs följande dokument i denna ordning:
 
-1. `./instruktioner/projektinstruktion-bullcow.md`
-2. `./bedomning_och_redovisning.md`
+1. `./instruktioner/projektinstruktion-kontaktbok.md`
 
 Projektinstruktionen beskriver projektets uppgift, krav och betygsnivåer.
-Dokumentet `bedomning_och_redovisning.md` innehåller checklistan och de uppgifter som ska fyllas i inför projektredovisningen.
 
 ## Dokumentera dina tekniska val
 
@@ -28,9 +26,8 @@ motivera vid redovisningen.
 
 Fyll i mallen:
 
-`../bedomning_och_redovisning.md`
+Filen "inlämningsblanket inför projketredovisning, Kontaktbok(zip)" i Canvas innehåller checklistan och de uppfiter som skall fyllas i inför projektredovisningen i två olika filformat, välj en utav dessa filer.
 
-Kontrollera särskilt att studentuppgifter, valt projektalternativ, önskad
-betygsnivå, GitHub-repository, tagg och commit-ID är ifyllda.
+Kontrollera särskilt att studentuppgifter, valt projektalternativ, önskad betygsnivå, GitHub-repository, tagg och commit-ID är ifyllda.
 
 Lämna därefter in den ifyllda mallen i Canvas.

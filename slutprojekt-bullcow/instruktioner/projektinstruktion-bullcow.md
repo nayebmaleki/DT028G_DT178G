@@ -9,10 +9,9 @@ Detta är ett av två alternativa slutprojekt. Projektet fördjupar algoritmer, 
 Bulls and Cows, av vilket Mastermind är en känd variant, är ett klassiskt kodknäckningsspel för två spelare där det går ut på att gissa sig vilket tal som motståndaren tänker på. De två rollerna i spelet är alltså en kodmakare, som hittar på talet, och en kodknäckare, som ska lista ut talet.
 Spelet fungerar enligt följande. Jag tänker på ett fyrsiffrigt tal där varje siffra endast får förekomma en gång, upprepningar är alltså inte tillåtna, och du ska gissa på vilket tal det är. Utifrån din gissning svarar jag med ett antal bulls eller cows. Du får en bull för varje siffra i talet som är på rätt plats och en cow för varje siffra som är rätt men på fel plats.
 
- (Notera att du inte får veta vilka tal som gav dig bull eller cow.) För siffror som inte är med i talet får du ingenting. Därefter får du gissa igen utifrån den information du har fått. Detta illustreras enklast
-med ett exempel.
-Exempel 1. Jag tänker på talet 1234. Din första gissning är 1437. Du får då som svar **two bulls** för ettan och trean,
-och du får **one cow** för fyran. Du gissar härnäst på 2437 och får då svaret **one bull** för trean och **two cows** för tvåan och fyran. Sedan fortsätter spelet tills du fått **four bulls** som svar.
+ (Notera att du inte får veta vilka tal som gav dig bull eller cow.) För siffror som inte är med i talet får du ingenting. Därefter får du gissa igen utifrån den information du har fått. Detta illustreras enklast med ett exempel.
+
+Exempel 1. Jag tänker på talet 1234. Din första gissning är 1437. Du får då som svar **two bulls** för ettan och trean, och du får **one cow** för fyran. Du gissar härnäst på 2437 och får då svaret **one bull** för trean och **two cows** för tvåan och fyran. Sedan fortsätter spelet tills du fått **four bulls** som svar.
 Notera återigen att du inte får veta för vilka siffror du får bulls respektive cows, detta får du veta här enbart för att exemplet ska vara tydligt.
 Det finns lite olika angripssätt för att lista ut talet, se avsnitt 3, och i detta projekt kommer du att titta på ett av dem, men fokus kommer att ligga på att implementera spelet.
 
@@ -20,8 +19,7 @@ Notera att Mastermind och Bulls and Cows skiljer sig något. I Bulls and Cows f�
 vilket de får göra i Mastermind. I Mastermind används också (oftast) bara talen 1-6 medan talen 0-9 används i Bulls and Cows.
 
 I detta projekt ska du till en början titta på en enkel algoritm för att lösa problemet, den algoritm du ska använda dig av ges nedan.
-Algoritmen har funktionen GenereraGissning för att generera en gissning utifrån tidigare gissningar, eller en
-initial gissning om inga tidigare gissningar finns. Algoritmen garanteras avslut om gissningarna och svaren i mängden G stämmer överens. Exempelvis om kodmakaren fuskar genom att under spelets gång byta sitt hemliga tal är resultatet av algoritmen odefinierat.
+Algoritmen har funktionen GenereraGissning för att generera en gissning utifrån tidigare gissningar, eller en initial gissning om inga tidigare gissningar finns. Algoritmen garanteras avslut om gissningarna och svaren i mängden G stämmer överens, däremot om kodmakaren fuskar genom att under spelets gång byta sitt hemliga tal är resultatet av algoritmen odefinierat.
 
 Följa algoritmen steg för steg och koppla pseudokoden till motsvarande C++-kod.
 
@@ -74,7 +72,7 @@ Med felhantering menas även att programmet ska hantera om en användare matar i
 Alla E- och C-krav gäller dessutom,
 
 - Utöka ditt program så att användaren kan agera kodknäckare och programmet är kodmakare, det vill säga ombytta roller jämfört med grunduppgiften. Du ska även skapa en highscorelista.
-- Highscorelista dokumenteras i `student_arbete/README.md`.
+- Highscorelista dokumenteras i `student_arbete/highscorelist.txt`.
 
 # A - Fördjupning
 
@@ -82,8 +80,7 @@ Alla E-, C- och B-krav gäller dessutom. Genomför minst ett alternativ fullstä
 
 1. **Självspel och statistik:** låt programmet spela mot sig självt och redovisa vilka koder som är svårast enligt tydligt definierade mått.
 2. **Förbättrad algoritm/strategi:** implementera och jämför en bättre strategi empiriskt med grundalgoritmen på samma testmängd.
-3. **Kommandoradsgränssnitt:** relevanta val kan anges via argument, `--help` finns och felaktiga argument hanteras kontrollerat. Du kan använda biblioteket getopt(3). Exempelvis om den exekverbara filen heter bullcow och vi vill specificera att highscorelistan ska
-   lagras i filen highscore.txt: `$ ./bullcow -f highscore.txt`
+3. **Kommandoradsgränssnitt:** relevanta val kan anges via argument, `--help` finns och felaktiga argument hanteras kontrollerat. Du kan använda biblioteket getopt(3). Exempelvis om den exekverbara filen heter bullcow och vi vill specificera att highscorelistan ska lagras i filen highscorelist.txt: `$ ./bullcow -f highscorelist.txt`
 
 Vald A-fördjupning ska verifieras med test eller mätning.
 
@@ -128,7 +125,7 @@ Tydliga och rimliga begränsningar på indata ska finnas där validering är rel
 
 # Inlämning och redovisningsversion
 
-Använd`Bullcow_inlamning_projektredovisning.pdf` för att lämna in följande information i Canvas inför redovisningen:
+Använd "*inlämningsblanket inför projketredovisning, Bullcow*" för att lämna in följande information i Canvas inför redovisningen:
 
 - valt projekt,
 - önskad betygsnivå,
